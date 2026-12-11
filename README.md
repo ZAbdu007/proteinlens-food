@@ -2,9 +2,9 @@
 
 Scan a food barcode and see whether the ingredients contain your allergens, including ones hidden under technical names (whey → milk, albumen → egg, semolina → wheat, E220–E228 → sulphites). Each result comes with a **data-confidence** rating, so you can see how far to trust the product information.
 
-**Live app:** https://YOUR-USERNAME.github.io/proteinlens-food/
-**Accuracy test page:** https://YOUR-USERNAME.github.io/proteinlens-food/accuracy.html
-**Landing page:** https://YOUR-USERNAME.github.io/proteinlens-food/landing.html
+**Live app:** https://zabdu007.github.io/proteinlens-food/
+**Accuracy test page:** https://zabdu007.github.io/proteinlens-food/accuracy.html
+**Landing page:** https://zabdu007.github.io/proteinlens-food/landing.html
 
 > ProteinLens gives information, not medical advice. It never says a product is "safe". Always check the pack.
 
