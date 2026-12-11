@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProteinLens Food – know what's really in your food</title>
+<meta name="claude:search" content="Launch landing page for ProteinLens Food, a free allergen barcode scanner for UK shoppers with food allergies or coeliac disease. It explains hidden ingredient names, the data-confidence rating and the free and Plus plans. Teal and white single-page marketing site with a phone mock-up of a scan result.">
+<meta name="description" content="Free allergen scanner for UK shoppers. Finds your allergens in the ingredient list, including hidden names like whey or semolina, and shows how reliable the data is.">
+<meta name="theme-color" content="#0b6e78">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, honest, specific; never "safe", never fear-led.
+   IDEA: a pharmacist's label reader: the answer first, the evidence underneath.
+   PICTURE: the real app result screen, with a hidden name decoded.
+   COLOUR and TYPE: deep teal field, white, ink; red only for "contains". Figtree.
+   LAYOUT: hero with phone, three proofs, how it works, honesty, plans, FAQ, footer. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b161b);--soft:light-dark(#eef5f6,#11222a);--ink:light-dark(#0f2a33,#e8f2f5);--mute:light-dark(#4a626b,#a2bcc5);--line:light-dark(#cddbe0,#2a434c);--brand:light-dark(#0b6e78,#5ec4cf);--deep:#0b4f57;--bad:#b42318;--badbg:#fdeceb;--warn:#8a4b05;--warnbg:#fdf1de;--info:#2d4a73;--infobg:#e8eef8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+a{color:var(--brand)}a:focus-visible,.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.in{max-width:1120px;margin:0 auto;padding:0 max(5vw,18px)}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0 0 14px;letter-spacing:-.015em}
+h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:20px;line-height:1.25}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 22px;border-radius:14px;font-weight:700;text-decoration:none;border:2px solid currentColor}
+.band{padding:clamp(48px,7vw,96px) 0}
+</style>
+</head>
+<body>
+
+<style>
+.nav{display:flex;align-items:center;gap:12px;padding:18px 0}.nav b{font-size:19px}
+.nav a.btn{margin-left:auto;min-height:44px;padding:8px 16px;color:var(--brand)}
+.hero{background:var(--deep);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center;padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(40px,6vw,72px)}
+.hero h1{font-size:clamp(40px,5.6vw,64px);font-weight:800}
+.hero p.lead{font-size:20px;color:#d5eef0;max-width:34em}
+.hero .btn.go{background:#fff;color:var(--deep);border-color:#fff}
+.hero .btn.ghost{color:#fff;margin-left:10px}
+.hero small{display:block;margin-top:16px;color:#a9d6da;font-size:14px}
+.phone{justify-self:center;width:min(330px,100%);background:#f2f6f7;color:#0f2a33;border-radius:38px;padding:18px 16px 22px;border:10px solid #062e33;box-shadow:0 30px 60px -20px #00000080}
+.phone .t{font-weight:800;font-size:20px;line-height:1.15;margin:4px 2px 2px}.phone .s{font-size:13px;color:#4a626b;margin:0 2px 10px}
+.pv{border:2px solid var(--bad);background:var(--badbg);color:var(--bad);border-radius:14px;padding:12px;font-weight:700;font-size:15px;line-height:1.3}
+.pv span{display:block;font-weight:500;font-size:13px;margin-top:2px}
+.pc{background:#fff;border:1px solid #cddbe0;border-radius:14px;padding:12px;margin-top:10px;font-size:13px;line-height:1.4}
+.pc b{display:block;font-size:14px;margin-bottom:4px}.bars{display:flex;gap:5px;margin:6px 0 2px}.bars i{flex:1;height:8px;border-radius:4px;background:#0b6e78}.bars i.o{background:#cddbe0}
+.tg{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:1px 8px;background:var(--badbg);color:var(--bad);margin-left:4px}.tg.w{background:var(--warnbg);color:var(--warn)}
+mark{background:#ffe08a;color:inherit;border-radius:3px;padding:0 2px}
+@media(max-width:820px){.hero .in{grid-template-columns:1fr}.hero .btn.ghost{margin:10px 0 0}}
+</style>
+<header class="in nav">
+  <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="13" r="9" fill="none" stroke="#0b6e78" stroke-width="3"/><path d="M19.5 19.5 28 28" stroke="#0b6e78" stroke-width="3.5" stroke-linecap="round"/><path d="M9 13h8M13 9v8" stroke="#0b6e78" stroke-width="2.2" stroke-linecap="round"/></svg>
+  <b>ProteinLens Food</b>
+  <a class="btn" href="index.html">Open the app</a>
+</header>
+<section class="hero">
+  <div class="in">
+    <div>
+      <h1>Know what's really in your food.</h1>
+      <p class="lead">Scan a barcode. ProteinLens finds your allergens in the ingredient list, including the ones hidden under names like <i>whey</i>, <i>albumen</i> or <i>semolina</i>, and tells you how far to trust the data.</p>
+      <a class="btn go" href="index.html">Scan a product, free</a><a class="btn ghost" href="#how">How it works</a>
+      <small>Works in your phone's browser. No account, no ads, nothing to install.</small>
+    </div>
+    <div class="phone" role="img" aria-label="App screen: a chocolate protein bar result saying it contains milk and peanuts, with whey decoded as milk and data confidence high">
+      <div class="t">Chocolate protein bar</div><div class="s">Example product</div>
+      <div class="pv">Contains milk and peanuts<span>Found in the ingredient list.</span></div>
+      <div class="pc"><b>Hidden names we decoded</b>Whey protein → milk <span class="tg">Contains</span><br>Lecithin → soya <span class="tg w">Check</span></div>
+      <div class="pc"><b>Data confidence: High</b><div class="bars"><i></i><i></i><i></i></div>Full ingredient list in English, updated this year.</div>
+      <div class="pc"><b>Ingredients</b><mark>Milk</mark> chocolate, <mark>whey protein</mark> isolate, <mark>peanuts</mark> (15%), maltitol…</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.proofs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+.proofs div{border-top:4px solid var(--brand);padding-top:16px}.proofs b{display:block;font-size:34px;line-height:1;margin-bottom:8px;color:var(--brand)}
+.proofs p{margin:0;color:var(--mute)}
+@media(max-width:760px){.proofs{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="in">
+  <h2>Labels are written for lawyers, not for you.</h2>
+  <p style="max-width:44em">Around 2.4 million UK adults live with a diagnosed food allergy. Reading every label is tiring, and the hard part is not the bold text. It's knowing that <i>casein</i> is milk, that <i>spelt</i> is wheat, or what "may contain" really means.</p>
+  <div class="proofs">
+    <div><b>14</b><p>UK regulated allergens checked, from milk and peanuts to lupin and sulphites.</p></div>
+    <div><b>150+</b><p>ingredient names decoded, including E-numbers and technical terms, with a plain-English reason for each.</p></div>
+    <div><b>0</b><p>times we'll call a product "safe". We show what we found and how reliable it is, so you decide.</p></div>
+  </div>
+</div></section>
+
+<style>
+.how{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;counter-reset:s;margin-top:26px}
+.steps div{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:22px}
+.steps div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;margin-bottom:12px}
+.steps p{margin:0;color:var(--mute)}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band how" id="how"><div class="in">
+  <h2>Three steps, about ten seconds.</h2>
+  <div class="steps">
+    <div><h3>Tell it what you avoid</h3><p>Pick from the 14 allergens. Your profile stays on your phone. There's no account to make.</p></div>
+    <div><h3>Scan the barcode</h3><p>Use your camera or type the number. We look the product up in Open Food Facts, the free public food database.</p></div>
+    <div><h3>Read the evidence</h3><p>See what was found and why, any "may contain" warning, and a confidence rating for the data behind it.</p></div>
+  </div>
+</div></section>
+
+<style>
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.vs{display:grid;gap:12px}.vs div{border-radius:14px;padding:14px 16px;border:2px solid}
+.vs .a{border-color:var(--bad);background:var(--badbg);color:var(--bad)}.vs .b{border-color:var(--warn);background:var(--warnbg);color:var(--warn)}.vs .c{border-color:var(--info);background:var(--infobg);color:var(--info)}
+.vs strong{display:block}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="in split">
+  <div>
+    <h2>Honest about what it doesn't know.</h2>
+    <p>Most scanner apps show a green tick when they find nothing. But "nothing found" might just mean the database is missing the ingredient list.</p>
+    <p>ProteinLens keeps two questions apart: <b>what's in it</b>, and <b>how sure can we be?</b> If the data is incomplete, old or not in English, you'll be told, and you'll never see a green tick.</p>
+    <p style="color:var(--mute);font-size:15px">ProteinLens gives information, not medical advice. It can't detect cross-contamination in kitchens. Always check the pack.</p>
+  </div>
+  <div class="vs" aria-label="The four kinds of result">
+    <div class="a"><strong>Contains milk</strong>Found in the ingredient list.</div>
+    <div class="b"><strong>Check the label for soya</strong>Lecithin can come from soya, egg or sunflower.</div>
+    <div class="b"><strong>May contain tree nuts</strong>The maker warns of shared equipment.</div>
+    <div class="c"><strong>None of your allergens found in the listed ingredients</strong>Not a guarantee. Check the pack.</div>
+  </div>
+</div></section>
+
+<style>
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:860px;margin-top:26px}
+.plan{border:2px solid var(--line);border-radius:20px;padding:26px}.plan.p{border-color:var(--brand)}
+.plan .pr{font-size:40px;font-weight:800;line-height:1;margin:6px 0 4px}.plan .pr small{font-size:16px;font-weight:600;color:var(--mute)}
+.plan ul{padding-left:20px;margin:14px 0 0}.plan li{margin:6px 0}
+.soon{display:inline-block;font-size:13px;font-weight:700;background:var(--soft);color:var(--brand);border-radius:999px;padding:3px 10px}
+@media(max-width:700px){.plans{grid-template-columns:1fr}}
+</style>
+<section class="band how" id="pricing"><div class="in">
+  <h2>Safety information is free. Always.</h2>
+  <p style="max-width:44em">Everything you need to check a product is free, with no ads and no daily limit. Plus adds conveniences for families and regular shoppers, and pays for the app to stay independent.</p>
+  <div class="plans">
+    <div class="plan"><h3>Free</h3><div class="pr">£0</div>
+      <ul><li>All 14 allergens and hidden-name decoding</li><li>"May contain" explained</li><li>Data-confidence rating</li><li>Unlimited scans and recent history</li><li>No ads, no account, no tracking</li></ul></div>
+    <div class="plan p"><h3>Plus <span class="soon">Coming 2027</span></h3><div class="pr">£1.99 <small>a month, or £14.99 a year</small></div>
+      <ul><li>Family profiles: check for up to 6 people at once</li><li>Food Standards Agency allergy alerts for products you've scanned</li><li>Read a label photo when a product isn't in the database</li><li>Saved list that works offline in the shop</li><li>Intolerances and diets (lactose, vegan, halal)</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+details{border-bottom:1px solid var(--line);padding:16px 0;max-width:820px}summary{font-weight:700;cursor:pointer;font-size:18px}
+details p{margin:10px 0 0;color:var(--mute)}
+footer{background:var(--deep);color:#d5eef0;padding:40px 0;font-size:15px}footer a{color:#fff}
+</style>
+<section class="band"><div class="in">
+  <h2>Questions</h2>
+  <details><summary>Is my allergy information shared?</summary><p>No. Your allergy profile and history are stored only in your browser. The only thing sent anywhere is the barcode number, to look the product up in Open Food Facts.</p></details>
+  <details><summary>Where does the product data come from?</summary><p>Open Food Facts, a free database built by volunteers and available under the Open Database Licence. Entries can be incomplete or out of date, which is why every result shows a confidence rating.</p></details>
+  <details><summary>Does it work in restaurants?</summary><p>No. ProteinLens reads packaged-food ingredient lists. It can't know how a dish was prepared, so always ask staff about allergens when eating out.</p></details>
+  <details><summary>Who makes ProteinLens?</summary><p>An independent student venture in London, built with people who live with food allergies. No food brand pays us or can influence a result.</p></details>
+</div></section>
+<footer><div class="in">
+  <p><b>ProteinLens Food</b>: information, not medical advice. Always read the pack and follow your clinician's guidance.</p>
+  <p>Product data © Open Food Facts contributors, <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>. <a href="index.html">Open the app</a> · <a href="accuracy.html">Accuracy testing</a></p>
+</div></footer>
+</body>
+</html>

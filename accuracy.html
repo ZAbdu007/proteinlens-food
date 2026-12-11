@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accuracy test – ProteinLens Food</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .wrap{max-width:1000px;padding-bottom:40px}
+  table{width:100%;border-collapse:collapse;font-size:.9rem}
+  th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+  .stat b{display:block;font-size:1.6rem}
+  textarea{min-height:120px} td select{min-height:36px;padding:4px 6px;width:auto}
+  .ok{color:var(--info)} .bad{color:var(--bad)}
+  .scroll{overflow-x:auto}
+</style>
+</head>
+<body>
+<header class="top" style="max-width:1000px"><a href="index.html" style="text-decoration:none;color:inherit"><b>ProteinLens Food</b></a><span>Accuracy test</span></header>
+<main class="wrap">
+  <h1>Accuracy test</h1>
+  <p>This page checks the detection engine against real products. For each barcode it reads the ingredient text with the engine alone, then compares the result with the allergens that Open Food Facts contributors have tagged. Disagreements are where one of them may be wrong, so check those against the physical pack and record your verdict.</p>
+  <div class="card">
+    <label for="codes">Barcodes (one per line, or separated by commas)</label>
+    <textarea id="codes" placeholder="5010003000131&#10;5000171002808"></textarea>
+    <div class="row" style="margin-top:8px"><button class="pri" id="run">Run test</button><button id="csv">Copy results as CSV</button><button id="clear">Clear results</button></div>
+    <p id="msg" class="mute" role="status"></p>
+  </div>
+  <div class="stats" id="stats"></div>
+  <div class="card scroll"><table>
+    <thead><tr><th>Product</th><th>Conf.</th><th>Engine (text only)</th><th>Database tags</th><th>Agreement</th><th>Hidden names</th><th>Pack check</th></tr></thead>
+    <tbody id="rows"><tr><td colspan="7" class="mute">No results yet.</td></tr></tbody>
+  </table></div>
+  <details class="card"><summary>How the metrics are calculated</summary>
+    <p>Each product × allergen pair is compared. <b>Both</b>: the engine found it in the text and the database tags it. <b>Engine only</b>: found in the text, not tagged (often an incomplete tag, sometimes a false positive). <b>Database only</b>: tagged but not found in the text (often missing or foreign-language text, sometimes a missed name). "Check" results count as found. "May contain" warnings are compared separately against trace tags.</p>
+    <p>Agreement = Both ÷ (Both + Engine only + Database only). Products without an ingredient list are counted but excluded from agreement.</p>
+  </details>
+</main>
+<script src="engine.js"></script>
+<script src="accuracy.js"></script>
+</body>
+</html>
